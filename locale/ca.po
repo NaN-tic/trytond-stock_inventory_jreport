@@ -157,3 +157,7 @@ msgstr "Canvia els paràmetres"
 msgctxt "xgettext:x:"
 msgid "Inventory report time limit exceeded. Reduce the selection or increase the timeout and try again."
 msgstr "S’ha superat el temps límit de l’informe d’inventari. Redueix la selecció o augmenta el temps límit i torna-ho a provar."
+
+msgctxt "model:stock.inventory.print_total_inventory.timeout,string:"
+msgid "Stock Inventory Print Total Inventory Timeout"
+msgstr "Temps d'espera de la impressió de l'inventari total"

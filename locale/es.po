@@ -157,3 +157,7 @@ msgstr "Cambiar los parámetros"
 msgctxt "xgettext:x:"
 msgid "Inventory report time limit exceeded. Reduce the selection or increase the timeout and try again."
 msgstr "Se ha superado el tiempo límite del informe de inventario. Reduce la selección o aumenta el tiempo límite y vuelve a intentarlo."
+
+msgctxt "model:stock.inventory.print_total_inventory.timeout,string:"
+msgid "Stock Inventory Print Total Inventory Timeout"
+msgstr "Tiempo de espera de la impresión del inventario total"
